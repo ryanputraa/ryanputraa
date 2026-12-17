@@ -43,6 +43,3 @@ Minecraft plugins. Computer Science at Universitas Indonesia and Advanced Comput
 ---
 
 **Usually working with:** Go · Python · Java / Spring Boot · TypeScript · Vue · PostgreSQL · Docker
-
-**Open to:** freelance data pipelines and scrapers, automation for businesses, full-stack builds,
-and Minecraft plugin commissions. [Get in touch](https://ryanbudianto.com/contact).
